@@ -4964,6 +4964,9 @@ const questions = [
 },
 {
   question: "A diploid cell enters mitosis with 16 chromosomes (32 chromatids). During anaphase, sister chromatids separate. How many chromosomes move toward each pole?",
+  category: "Mitosis",
+  exam: "Exam 2",
+  difficulty: "Medium",
   options: [
     "4",
     "8",
