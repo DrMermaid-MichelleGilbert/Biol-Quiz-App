@@ -13481,7 +13481,7 @@ const questions = [
 },
   {
   question: "According to the Hardy-Weinberg equation, what does p represent?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Easy",
   options: [
@@ -13501,7 +13501,7 @@ const questions = [
 
 {
   question: "According to the Hardy-Weinberg equation, what does q represent?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Easy",
   options: [
@@ -13521,7 +13521,7 @@ const questions = [
 
 {
   question: "Which equation describes genotype frequencies under Hardy-Weinberg equilibrium?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Easy",
   options: [
@@ -13541,7 +13541,7 @@ const questions = [
 
 {
   question: "If the frequency of allele A is 0.7, what is the frequency of allele a?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13561,7 +13561,7 @@ const questions = [
 
 {
   question: "If p = 0.6 and q = 0.4, what is the expected frequency of homozygous recessive individuals?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13581,7 +13581,7 @@ const questions = [
 
 {
   question: "If p = 0.8 and q = 0.2, what is the expected frequency of heterozygotes?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13601,7 +13601,7 @@ const questions = [
 
 {
   question: "In a population at Hardy-Weinberg equilibrium, 9% of individuals are homozygous recessive. What is q?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13621,7 +13621,7 @@ const questions = [
 
 {
   question: "In a population at Hardy-Weinberg equilibrium, 16% of individuals are homozygous recessive. What is the frequency of the dominant allele?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13641,7 +13641,7 @@ const questions = [
 
 {
   question: "A population contains 36% homozygous dominant individuals. If the population is in Hardy-Weinberg equilibrium, what is p?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13661,7 +13661,7 @@ const questions = [
 
 {
   question: "Which condition is NOT required for Hardy-Weinberg equilibrium?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13681,7 +13681,7 @@ const questions = [
 
 {
   question: "Which evolutionary force directly violates Hardy-Weinberg equilibrium by favoring certain phenotypes?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13701,7 +13701,7 @@ const questions = [
 
 {
   question: "A population's allele frequencies remain unchanged for many generations. This population is most likely:",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13721,7 +13721,7 @@ const questions = [
 
 {
   question: "A population contains 1000 individuals. If q² = 0.25, approximately how many individuals are expected to be homozygous recessive?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13741,7 +13741,7 @@ const questions = [
 
 {
   question: "If q = 0.2, what is the expected percentage of heterozygotes in the population?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13761,7 +13761,7 @@ const questions = [
 
 {
   question: "Which observation would provide the strongest evidence that a population is NOT in Hardy-Weinberg equilibrium?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13780,7 +13780,7 @@ const questions = [
 },
   {
   question: "A population of spotted hyenas has maintained the same allele frequencies for a coat-color gene over 50 generations. Which conclusion is most consistent with this observation?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13800,7 +13800,7 @@ const questions = [
 
 {
   question: "A small island population of fanfishes is founded by only three individuals. Which evolutionary process is most likely to affect allele frequencies in the new population?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13820,7 +13820,7 @@ const questions = [
 
 {
   question: "A hurricane drastically reduces the size of a sea turtle population. The surviving individuals have different allele frequencies than the original population. This is an example of:",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13840,7 +13840,7 @@ const questions = [
 
 {
   question: "A population of orchids experiences strong pollinator preference for purple flowers over white flowers. What evolutionary force is acting on the population?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13860,7 +13860,7 @@ const questions = [
 
 {
   question: "A population of wolves receives many migrants from a neighboring population. Which Hardy-Weinberg assumption is being violated?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13880,7 +13880,7 @@ const questions = [
 
 {
   question: "Researchers discover that a population of fanfishes with a rare jaw morphology survives better during years of low food availability. What is the most likely long-term outcome?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13900,7 +13900,7 @@ const questions = [
 
 {
   question: "A biologist finds that allele frequencies differ between two populations of prairie dogs. What can be concluded?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13920,7 +13920,7 @@ const questions = [
 
 {
   question: "In a population of beetles, only a few individuals survive a pesticide application. The survivors carry alleles that were previously uncommon. This is an example of:",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13940,7 +13940,7 @@ const questions = [
 
 {
   question: "A population of hyenas contains 64% homozygous dominant individuals for a trait. Assuming Hardy-Weinberg equilibrium, what is the frequency of the dominant allele?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -13960,7 +13960,7 @@ const questions = [
 
 {
   question: "An isolated population of salamanders becomes extremely small. Over time, rare alleles are lost purely by chance. Which process is occurring?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -13980,7 +13980,7 @@ const questions = [
 
 {
   question: "A geneticist observes that mating in a bird population occurs only between individuals with similar plumage colors. Which Hardy-Weinberg assumption is violated?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -14000,7 +14000,7 @@ const questions = [
 
 {
   question: "A population of fanfishes contains 4% homozygous recessive individuals for a trait. Assuming Hardy-Weinberg equilibrium, what is the frequency of the recessive allele?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -14020,7 +14020,7 @@ const questions = [
 
 {
   question: "A severe drought causes only large-seeded plants to survive and reproduce. Which evolutionary mechanism best explains the resulting change in allele frequencies?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Medium",
   options: [
@@ -14040,7 +14040,7 @@ const questions = [
 
 {
   question: "Researchers compare two populations of fanfishes separated by a deep ocean trench. After thousands of generations, their allele frequencies differ substantially. What is the most likely explanation?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
@@ -14060,7 +14060,7 @@ const questions = [
 
 {
   question: "A population initially meets all Hardy-Weinberg assumptions. A new predator is introduced and begins preferentially consuming brightly colored individuals. What is the most likely result?",
-  category: "Population Genetics",
+  category: "Population Genetics and Evolution",
   exam: "Exam 5",
   difficulty: "Hard",
   options: [
