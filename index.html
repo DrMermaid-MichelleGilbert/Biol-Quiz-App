@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>BIOL 114, Exam Practice v1.0.6 [stable]</title>
+  <title><title>Engage with Biology v1.1 [stable]</title></title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="stylesheet"
@@ -162,6 +162,14 @@ font-weight: bold;
 text-decoration: underline;
 }
 
+.disclaimer {
+  color: #d0d0d0;
+  font-size: 0.8rem;
+  max-width: 800px;
+  margin: 1rem auto 0;
+  line-height: 1.4;
+}
+
 
 /* fade styles */
 .fade-in {
@@ -245,7 +253,11 @@ text-decoration: underline;
 
 <body>
 
-<h3>BIOL 114, Exam Practice v1.0.6 [stable]</h3>
+<h3>Engage with Biology v1.1</h3>
+<p class="subtitle">
+Interactive biology practice powered by retrieval learning,
+tailored for BIOL 114
+</p>
 
 <!-------Dyslexia Option Toggle-->
 <label>
@@ -263,33 +275,17 @@ text-decoration: underline;
 
 <!-- Course Code Option -->
 
-<label>Reason for Use (optional):</label>
+<label>Reason for Use (required):</label>
 
 <select id="courseCodeInput">
   <option value="">Please select an option</option>
 
-  <option value="BIOL114-FA26-001">
-    BIOL 114 Fall 2026 - Section 001
+  <option value="BIOL114-SP27-001">
+    BIOL 114 Spring 2027 - Section 001
   </option>
 
-  <option value="BIOL114-FA26-002">
-    BIOL 114 Fall 2026 - Section 002
-  </option>
-
-  <option value="BIOL114-FA26-003">
-    BIOL 114 Fall 2026 - Section 003
-  </option>
-
-  <option value="BIOL114-FA26-004">
-    BIOL 114 Fall 2026 - Section 004
-  </option>
-
-  <option value="BIOL114-FA26-005">
-    BIOL 114 Fall 2026 - Section 005
-  </option>
-
-  <option value="BIOL114-FA26-006">
-    BIOL 114 Fall 2026 - Section 006
+  <option value="BIOL114-SP27-002">
+    BIOL 114 Spring 2027 - Section 002
   </option>
 
  <option value="PreMed Practice">
@@ -305,13 +301,13 @@ text-decoration: underline;
   type="button"
   class="saveCodeBtn"
   onclick="saveCourseCode()">
-  Start Quiz
+  Save Code
 </button>
 
 <br>
 
 <small id="courseCodeStatus">
-Please select an option and click Start Quiz.
+Please select an option and click Save Code.
 </small>
 
 <br><br>
@@ -339,8 +335,8 @@ Please select an option and click Start Quiz.
   <option value="Central Dogma">Central Dogma</option>
   <option value="Meiosis">Meiosis</option>
   <option value="Mendelian Genetics">Mendelian Genetics</option>
-  <option value="Predicting Phenotypes and Genotypes">Predicting Phenotypes and Genotypes</option>
   <option value="Multiple Alleles and Pedigrees">Multiple Alleles and Pedigrees</option>
+  <option value="Predicting Phenotypes and Genotypes">Predicting Phenotypes and Genotypes</option>
   <option value="Sex Chromosomes">Sex Chromosomes</option>
   <option value="Linked Genes">Linked Genes</option>
   <option value="Cellular Respiration">Cellular Respiration</option>
@@ -369,7 +365,7 @@ Please select an option and click Start Quiz.
 <!-- Question and options -->
 <div id="quizContainer">
   <h2 id="question">
-    Please select a reason for use and click Start Quiz to begin.
+    Please select a reason for use and click Save Code to begin.
   </h2>
   <p id="score"></p>
   <div id="questionMeta"></div>
@@ -383,9 +379,61 @@ Please select an option and click Start Quiz.
 
 <button onclick="nextQuestion()">Next</button>
 
-<script src="biol114questions.js"></script>
+<script src="categories/Evolution.js"></script>
+<script src="categories/Chemistry_of_Life.js"></script>
+<script src="categories/Prokaryotes.js"></script>
+<script src="categories/Eukaryotes.js"></script>
+<script src="categories/Protists.js"></script>
+
+<script src="categories/DNA_Replication.js"></script>
+<script src="categories/Mitosis.js"></script>
+<script src="categories/Central_Dogma.js"></script>
+
+<script src="categories/Meiosis.js"></script>
+<script src="categories/Mendelian_Genetics.js"></script>
+<script src="categories/Predicting_Phenotypes_and_Genotypes.js"></script>
+<script src="categories/Multiple_Alleles_and_Pedigrees.js"></script>
+<script src="categories/Sex_Chromosomes.js"></script>
+<script src="categories/Linked_Genes.js"></script>
+
+<script src="categories/Cellular_Respiration.js"></script>
+<script src="categories/Fungi.js"></script>
+<script src="categories/Photosynthesis.js"></script>
+
+<script src="categories/Plant_Biology.js"></script>
+<script src="categories/Population_Genetics_and_Evolution.js"></script>
+
+
 
 <script>
+
+const questions = [
+  ...evolutionQuestions,
+  ...chemistryOfLifeQuestions,
+  ...prokaryotesQuestions,
+  ...eukaryotesQuestions,
+  ...protistsQuestions,
+
+  ...dnaReplicationQuestions,
+  ...mitosisQuestions,
+  ...centralDogmaQuestions,
+
+  ...meiosisQuestions,
+  ...mendelianGeneticsQuestions,
+  ...predictingPhenotypesAndGenotypesQuestions,
+  ...multipleAllelesAndPedigreesQuestions,
+  ...sexChromosomesQuestions,
+  ...linkedGenesQuestions,
+
+  ...cellularRespirationQuestions,
+  ...fungiQuestions,
+  ...photosynthesisQuestions,
+
+  ...plantBiologyQuestions,
+  ...populationGeneticsAndEvolutionQuestions
+];
+
+console.log("Question count:", questions.length);
 
 //----Anonymous Session ID----
 const sessionId =
@@ -637,7 +685,7 @@ setTimeout(() => {
     questionEl.innerText = q.question;
 
     const questionMetaEl = document.getElementById("questionMeta");
-    questionMetaEl.innerText = `Exam: ${q.exam} | Category: ${q.category} | Difficulty: ${q.difficulty}`;
+    questionMetaEl.innerText = `Exam: ${q.exam} | Category: ${q.category}`;
 
     // ✅ update score display
     document.getElementById("score").innerText =
@@ -848,13 +896,15 @@ function startReview() {
 </script>
 
 <footer>
-  <p>Written and developed by Michelle Gilbert, PhD.</p>
+  <p>Open-access educational software</p>
+  <p>Created and maintained by Michelle Gilbert, Ph.D.</p>
   <p>
     <a href="https://michellemorphometrics.com/engage-with-biology/"
        target="_blank">
        Learn more about this project
     </a>
   </p>
+  <p class = "disclaimer">No personally identifying information is collected. Aggregate and anonymous usage data may be shared with academic collaborators and used in future educational research, presentations, and publications.</p>
 </footer>
 
 </body>
